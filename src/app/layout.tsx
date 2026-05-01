@@ -23,15 +23,15 @@ const orbitron = Orbitron({
 
 export const metadata: Metadata = {
     title: {
-        default: "Abdul Majeed | Full Stack Engineer",
-        template: "%s | Abdul Majeed"
+        default: "Muhammad Kaleem | Full Stack Engineer",
+        template: "%s | Muhammad Kaleem"
     },
-    description: "Digital Architect & Full Stack Engineer specializing in high-performance digital ecosystems. Explore the portfolio of Abdul Majeed.",
-    keywords: ["Full Stack Engineer", "Next.js Developer", "React Architect", "Abdul Majeed", "Portfolio"],
-    authors: [{ name: "Abdul Majeed" }],
-    creator: "Abdul Majeed",
+    description: "Digital Architect & Full Stack Engineer specializing in high-performance digital ecosystems. Explore the portfolio of Muhammad Kaleem.",
+    keywords: ["Full Stack Engineer", "Next.js Developer", "React Architect", "Muhammad Kaleem", "Portfolio"],
+    authors: [{ name: "Muhammad Kaleem" }],
+    creator: "Muhammad Kaleem",
     icons: {
-        icon: "/favicon.ico", // Ensure this exists or matches your file
+        icon: "/favicon.ico", 
     },
 };
 

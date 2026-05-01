@@ -9,7 +9,7 @@ export const sendEmail = async (name: string, email: string, message: string) =>
     try {
         const { data, error } = await resend.emails.send({
             from: 'onboarding@resend.dev',
-            to: ['am3979629@gmail.com'],
+            to: ['kaleemkhan5688137@gmail.com'],
             subject: `New Message from ${name}`,
             html: `
         <h2>New Message from Portfolio</h2>

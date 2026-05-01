@@ -4,6 +4,18 @@ import { m } from 'framer-motion';
 const Experience = () => {
     const jobs = [
         {
+            role: "WordPress Developer | Custom Theme & Elementor Expert",
+            company: "Specialized Services",
+            date: "2020 — Present",
+            items: [
+                "Building fast, responsive & conversion-focused WordPress websites",
+                "Custom Theme Development and Astra child theme customization",
+                "Advanced Elementor design with custom widgets and layouts",
+                "High-performance optimization and website speed engineering",
+                "Comprehensive bug fixing and cross-browser layout corrections"
+            ]
+        },
+        {
             role: "Senior Full-Stack Developer",
             company: "Tech Architect Solution",
             date: "2023 — Present",

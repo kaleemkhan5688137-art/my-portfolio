@@ -72,14 +72,14 @@ const Hero = () => {
                         className="relative w-full aspect-[4/5] md:aspect-square lg:aspect-auto lg:h-[65vh] xl:h-[75vh] max-h-[400px] md:max-h-none rounded-2xl md:rounded-none overflow-hidden md:overflow-visible z-10"
                     >
                         <Image
-                            src="/profile.png"
-                            alt="Abdul Majeed"
+                            src="/full-stack-hero.png"
+                            alt="Muhammad Kaleem"
                             width={800}
                             height={1000}
                             priority
                             quality={75}
                             sizes="(max-width: 768px) 100vw, 50vw"
-                            className="w-full h-full object-cover md:object-contain object-bottom opacity-100 grayscale hover:grayscale-0 transition-all duration-700 relative z-20"
+                            className="w-full h-full object-contain md:object-contain object-center opacity-100 transition-all duration-700 relative z-20"
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-dark via-transparent to-transparent z-25 bottom-0 h-1/3 md:hidden"></div>
                     </m.div>

@@ -27,14 +27,14 @@ export default function Home() {
                         <div className="absolute top-[20%] left-0 w-[70%] h-[60%] bg-blue-500/[0.02] blur-[120px] rounded-full pointer-events-none"></div>
 
                         <Image
-                            src="/sidebar-clean.png"
-                            alt="Majeed Profile"
+                            src="/full-stack-hero.png"
+                            alt="Muhammad Kaleem Profile"
                             width={800}
                             height={1200}
                             quality={85}
                             priority={true}
                             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 45vw, 35vw"
-                            className="w-full h-full object-cover object-top opacity-100 transition-all duration-1000 origin-top grayscale hover:grayscale-0 relative z-10 scale-105 group-hover:scale-110"
+                            className="w-full h-full object-cover object-center transition-all duration-1000 origin-top grayscale hover:grayscale-0 relative z-10 scale-105 group-hover:scale-110"
                         />
 
                         {/* Stat Card Overlay */}

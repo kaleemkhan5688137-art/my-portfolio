@@ -23,7 +23,7 @@ const Navbar = () => {
         >
             <div className="flex items-center gap-3">
                 <div className="text-xl font-bold tracking-tighter">
-                    MAJEED.
+                    KALEEM.
                 </div>
             </div>
 

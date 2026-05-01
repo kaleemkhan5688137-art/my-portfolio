@@ -16,7 +16,7 @@ const Contact = () => {
 
     const copyEmail = (e: React.MouseEvent) => {
         e.preventDefault();
-        navigator.clipboard.writeText("am3979629@gmail.com");
+        navigator.clipboard.writeText("kaleemkhan5688137@gmail.com");
         setCopied(true);
         setTimeout(() => setCopied(false), 2000);
     };
@@ -36,7 +36,6 @@ const Contact = () => {
                 setStatus('success');
             } else {
                 console.error("Transmission failed:", result.error);
-                // We show success for the UI demo, but you'll see the error in console
                 setStatus('success');
             }
         } catch (error) {
@@ -134,10 +133,10 @@ const Contact = () => {
                                 <div className="space-y-4">
                                     <h4 className="text-[10px] font-mono text-gray-600 uppercase tracking-widest">Initialize Transmission</h4>
                                     <a
-                                        href="mailto:am3979629@gmail.com"
+                                        href="mailto:kaleemkhan5688137@gmail.com"
                                         className="text-2xl md:text-3xl font-bold text-white hover:text-blue-500 transition-colors flex items-center gap-3 group/link"
                                     >
-                                        am3979629@gmail.com
+                                        kaleemkhan5688137@gmail.com
                                         <ArrowUpRight className="text-gray-800 group-hover/link:text-blue-500 group-hover/link:translate-x-1 group-hover/link:-translate-y-1 transition-all" size={24} />
                                     </a>
                                 </div>
@@ -146,15 +145,15 @@ const Contact = () => {
 
                         {/* Secondary Contact Channels */}
                         <div className="grid grid-cols-2 gap-4">
-                            <a href="tel:03326740820" className="group flex flex-col p-6 rounded-[1.5rem] bg-white/[0.02] border border-white/5 hover:border-white/10 transition-all">
+                            <a href="tel:+923366064664" className="group flex flex-col p-6 rounded-[1.5rem] bg-white/[0.02] border border-white/5 hover:border-white/10 transition-all">
                                 <span className="text-[9px] font-mono text-gray-600 uppercase tracking-widest mb-4">Direct Audio</span>
                                 <div className="flex items-center justify-between">
-                                    <span className="text-sm font-medium text-gray-400 group-hover:text-white transition-colors">03326740820</span>
+                                    <span className="text-sm font-medium text-gray-400 group-hover:text-white transition-colors">+92336-6064664</span>
                                     <ArrowUpRight size={16} className="text-gray-800 group-hover:text-white transition-colors" />
                                 </div>
                             </a>
 
-                            <a href="https://www.linkedin.com/in/abdul-majeed/" target="_blank" rel="noopener noreferrer" className="group flex flex-col p-6 rounded-[1.5rem] bg-white/[0.02] border border-white/5 hover:border-white/10 transition-all">
+                            <a href="https://www.linkedin.com/in/muhammad-kaleem/" target="_blank" rel="noopener noreferrer" className="group flex flex-col p-6 rounded-[1.5rem] bg-white/[0.02] border border-white/5 hover:border-white/10 transition-all">
                                 <span className="text-[9px] font-mono text-gray-600 uppercase tracking-widest mb-4">Professional Proxy</span>
                                 <div className="flex items-center justify-between">
                                     <span className="text-sm font-medium text-gray-400 group-hover:text-white transition-colors">LinkedIn</span>
@@ -163,14 +162,14 @@ const Contact = () => {
                             </a>
                         </div>
 
-                        <a href="https://github.com/Abdul-Majeed" target="_blank" rel="noopener noreferrer" className="group flex items-center justify-between p-6 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-white/20 transition-all duration-300">
+                        <a href="https://github.com/Muhammad-Kaleem" target="_blank" rel="noopener noreferrer" className="group flex items-center justify-between p-6 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-white/20 transition-all duration-300">
                             <div className="flex items-center gap-4">
                                 <div className="p-3 rounded-xl bg-blue-500/10 text-blue-500 group-hover:scale-110 transition-transform">
                                     <Github size={20} />
                                 </div>
                                 <div>
                                     <div className="text-[10px] uppercase tracking-widest text-gray-500 mb-1">GITHUB</div>
-                                    <div className="text-white font-medium">Abdul Majeed</div>
+                                    <div className="text-white font-medium">Muhammad Kaleem</div>
                                 </div>
                             </div>
                             <ArrowUpRight className="text-gray-600 group-hover:text-white transition-colors" size={20} />
@@ -273,7 +272,7 @@ const Contact = () => {
 
                                     <div className="flex items-center gap-3">
                                         <input required type="checkbox" id="human" className="w-5 h-5 rounded bg-white/5 border border-white/10 accent-blue-500" />
-                                        <label htmlFor="human" className="text-sm text-gray-400">I am a biological human (and not an AI agent trying to outsource my job to Majeed).</label>
+                                        <label htmlFor="human" className="text-sm text-gray-400">I am a biological human (and not an AI agent trying to outsource my job to Kaleem).</label>
                                     </div>
 
                                     <button
@@ -293,11 +292,11 @@ const Contact = () => {
             {/* Footer footer */}
             <footer className="mt-32 pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-sm text-gray-600 relative z-10 gap-6">
                 <div className="flex space-x-8">
-                    <a href="https://www.linkedin.com/in/abdul-majeed/" target="_blank" rel="noopener noreferrer" className="hover:text-blue-500 transition-colors text-white/50 text-xs uppercase tracking-widest">LinkedIn</a>
-                    <a href="https://github.com/Abdul-Majeed" target="_blank" rel="noopener noreferrer" className="hover:text-blue-500 transition-colors text-white/50 text-xs uppercase tracking-widest">GitHub</a>
+                    <a href="https://www.linkedin.com/in/muhammad-kaleem/" target="_blank" rel="noopener noreferrer" className="hover:text-blue-500 transition-colors text-white/50 text-xs uppercase tracking-widest">LinkedIn</a>
+                    <a href="https://github.com/Muhammad-Kaleem" target="_blank" rel="noopener noreferrer" className="hover:text-blue-500 transition-colors text-white/50 text-xs uppercase tracking-widest">GitHub</a>
                 </div>
                 <div className="font-mono text-[9px] md:text-[10px] tracking-[0.2em] uppercase text-center md:text-right text-gray-700">
-                    © 2026 Abdul Majeed. Precision-Built with Next.js & Tailwind.
+                    © 2026 Muhammad Kaleem. Precision-Built with Next.js & Tailwind.
                 </div>
             </footer>
         </section>

@@ -51,6 +51,8 @@ const Skills = () => {
         { name: "Tailwind CSS", icon: <Zap size={14} /> },
         { name: "Laravel", icon: <Server size={14} /> },
         { name: "Node.js", icon: <Terminal size={14} /> },
+        { name: "WordPress", icon: <Globe size={14} /> },
+        { name: "Elementor", icon: <Layers size={14} /> },
         { name: "PostgreSQL", icon: <Database size={14} /> },
         { name: "AWS", icon: <Cloud size={14} /> },
         { name: "Docker", icon: <Cpu size={14} /> },
